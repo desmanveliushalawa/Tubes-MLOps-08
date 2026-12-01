@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.json
+!reports/*.json
+data/raw/*.csv
+data/processed/
+logs/*.jsonl
+mlruns/
+mlartifacts/
+mlflow.db
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+a.md
