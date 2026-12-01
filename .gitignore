@@ -14,4 +14,4 @@ mlflow.db
 .pytest_cache/
 .ruff_cache/
 
-a.md
+*.pdf
