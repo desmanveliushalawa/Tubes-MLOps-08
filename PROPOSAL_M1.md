@@ -9,11 +9,11 @@
 
 | No | Nama | NIM | Peran |
 | :-: | :--- | :--- | :--- |
-| 1 | Desman | `123450114` | Project Manager & DVC Lead |
-| 2 | Wawa | `123450077` | Data Engineer (DVC & Validasi Data) |
-| 3 | Caca | `123450046` | Data Analyst (EDA & Feature Engineering) |
-| 4 | Feby | `123450042` | ML Engineer (Training, MLflow, Monitoring & Retrain) |
-| 5 | Arini | `123450069` | Deploy, QA & Docs Lead (FastAPI, Docker, CI/CD) |
+| 1 | Desman Velius Halawa | `123450114` | Project Manager & DVC Lead |
+| 2 | Wan Nashwa Alhasni Yuska | `123450077` | Data Engineer (DVC & Validasi Data) |
+| 3 | Feby Wulandari | `123450046` | Data Analyst (EDA & Feature Engineering) |
+| 4 | Gusti Putu Ferazka | `123450042` | ML Engineer (Training, MLflow, Monitoring & Retrain) |
+| 5 | Arini Putri Elendra | `123450069` | Deploy, QA & Docs Lead (FastAPI, Docker, CI/CD) |
 
 ---
 
