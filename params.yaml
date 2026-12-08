@@ -1,0 +1,18 @@
+data:
+  raw_path: data/raw/hotel_bookings.csv
+  leakage_columns:
+    - reservation_status
+    - reservation_status_date
+  v1_years: [2015, 2016]
+  batch_new_years: [2017]
+  random_state: 42
+  val_size: 0.2
+  test_size: 0.2
+
+train:
+  n_trials: 5
+  primary_metric: f1
+
+promotion:
+  min_f1: 0.78
+  must_beat_champion: true
